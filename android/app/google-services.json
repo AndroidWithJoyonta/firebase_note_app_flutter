@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "183841562338",
+    "project_id": "notepad-d1708",
+    "storage_bucket": "notepad-d1708.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:183841562338:android:ae09101a151ad4eae688bb",
+        "android_client_info": {
+          "package_name": "com.example.youtube_project"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAvbBglS9SpQPswyOK7K3TfdH3OH93OibA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
